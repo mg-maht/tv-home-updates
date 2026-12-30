@@ -1,10 +1,18 @@
 {
-  "revision": 7,
+  "revision": 8,
   "update": {"name": "2.0", "versionCode": 9, "url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/tv-home-v2.0.0.apk", "sha256": "817e92a755a2fd9a485decfc570e48831ae117f56c853fab2cee8f3ff89d1718"},
   "layout": "list",
   "background": "golf-coast",
   "main": ["sling", "youtube", "netflix", "peacock", "hulu", "appletv", "hotstar", "espn"],
   "second": ["spotify", "prime", "tennistv", "f1", "sonyliv"],
+  "photos": [
+    {"url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/photos/a2594ac01c0f234e.bin", "sha256": "a2594ac01c0f234ec36612efe8478e61e9315b038020da15727d81fc1436b93e", "keys": {"c37413e9512e28a2": "hRig3ytnqJx6hCzQXa5zju5A4ov01jqPmGq2wWwA4gQ7rWdk2BbwZjAYTX0WQ7a04U4H2oHo6Y2E9AdbKEGSspTQ2G1d+/Xk+WBx7j8pEdDYxSeeKIQDQXkwAP+wqfC8aZmSELT4nW2CoMSNpeXuL5r8XeCqZ1j8DJ6ehfeB2d7X8N79YP1fTbXgFde+pC3Rxw64Qy5xJ98olK5w/tm7CemiIytNFOmZXc/EFewGWPYCBiSRPzvYmncnNzvu5PCpadhEGpYo1IG/EGgRBTaM8TetrLm0NNauJGw4P90jn2OoaMs8GRmbXen6asmRn4NGFwoyFqe6vRfqQ9WIiq+3qg=="}},
+    {"url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/photos/1073bcf001774ae3.bin", "sha256": "1073bcf001774ae3c3ec7c2f8b6bebbf303168576eb27e19630a69dbcc8b48c1", "keys": {"c37413e9512e28a2": "Fcm0T0lC0K0X/YcBKFCCX71mW5Dajek4VVNQdeHNqBh7hbwrf7A7pbYR0JO5Tri7nMU1ySvuBTuL8Wzz3b+SJYMcVnm3F17un6A7USVSc3RJQYVKbbFPg+qO7xwlF/IlYH3++D71BuqmfRNEYj+mwCNDUG/bxCX7IoI122s2zyR/f7VLdWa/yLZj7xzj5vywef3Ys55W3k4rbTL0K6xp4EPRK7gzVwYtwCm+2rCK09m9EdJtxQTxo/wlkjjYee6d8uCrV/OUOyye+Qe0ht5B3v3NUBLf0LIvpLpwSGwdYQBrx3DHGEK0DFImSSn7XDS4bDhFs/Wkd+VBQtxkFmc6Vg=="}},
+    {"url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/photos/7bd49629c2546dde.bin", "sha256": "7bd49629c2546dde9b2c604a589cdd7a5374271f8e951959548a7332678b6e26", "keys": {"c37413e9512e28a2": "HTfOWCICbkv9xWV3CizDJA3AkHwXPKZd5R91Lo05/R1IMdlsvZ+2H4sjwAXpj1D41Z7v/t0DByZZYRgoe59xsK/YbcCglgWsNoTMUuS52fWJ/mY7ABqcBXP1ma96P8dQvUuDZKebBRD53/diMfS3SCcrVhvvxlvDT9V5ZNbmzvp0LjrAra4CWiQGkPzZL2KzCEQ/sZwMPSHHK54iOHrFs5OefIHrmmg2Vb3Ww5CnkFCrR0YwftqD2PivrXgYIcPa451t5ZGk1CU+oylH+ko5orcqCEoSPw7Wwu901TEAbQJ8+0RazIWJT6R+wV1K1DEFldHcy+R53i/ULPd5zKxFQw=="}},
+    {"url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/photos/ebcc4edbfc7a568f.bin", "sha256": "ebcc4edbfc7a568fd422de3bc2de855d2455bdf7a8a142206eedb1f466f94332", "keys": {"c37413e9512e28a2": "hgmgMU2aw6E9JQwQBZOWBkRIqLIgmWBXuQ3CQHatIdIb+6KCRCxG5thRve5pgQSGXaEaA2LdTieRJ/CFqqZyiXhxqpQ2BzuX4VbXl+tgf0kw+AG1XVBE6/NBt0BysAeniP6HDSq49C3NbdYmzi1mSShCgZo0aOmil7aNszpSrnIVZ4kfgXFtF3DeqgtvpDCBnLJuCIMomJm32FuJjS4tVpUdZD6Yw/d4A4V3XnW3exgrUYu7VcRtkQaGO374M/KemzTJvwndBxILkksGyZqcKyrdGDC/GAKHotKigm2aVeJv8b1lhB0JK9PUPhMdN5Wjq7nLxvYWvc9k0qCcfb4ynA=="}},
+    {"url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/photos/894db647aea8872b.bin", "sha256": "894db647aea8872b081c18aa80a64e37ce199f4ab25c91bd769ab5cee9f87e0f", "keys": {"c37413e9512e28a2": "SAoo6DXVUXp01L8/NuFJbiiMBz/xACwpuaRVCQMDQTLaUC2WWxeoaV4dshqk+mi3ZJf9TGl11aSNyfx6wqbf8qzfZvr4JOC3paeqz24kuX+FqaT0bNWy4iK3EJT0J397lBIuDgJPEbu5I9B47v9Y+FvyA2JZLrPNHQNaQLmeTRJg1xgE6Bf8JJnakIqAcnuDbScjsj/Q+UJRsaoVUIfqsqvDT7zbgX+e60jQCm178s+NKmggfmLL55QlM89EnWwZuvxYrHbxkbRckFuSTnAQBkv+DXwJi6w+Ukkwgu1DYNi9VeftWJYDf77wZKQTIqNcvw9LPldcxgc7eh/FtI6eIQ=="}},
+    {"url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/photos/1ed3fe3572a20ebe.bin", "sha256": "1ed3fe3572a20ebe501cf747f3a6dc39688143ac9995bfa1e486d5d14c5ad968", "keys": {"c37413e9512e28a2": "cEx3RBGBhF9FP5kY/LeC69/bHUUTy0d6lzZBvilTkUXKFMgKPNWEHJin7Dl7koyEE6IgK0RA7BYQWHt0obLi5kwVryJJtDEmd18ZAaIX/oopDFFx/YDr99bfSZRGNAJ1keyywDxlN8prK3T8RUE63jffMWdKXap+a32WhV0XgzM4ZPUiogxSTpi5u5gU1eknC4RDUinHSjjWuh0jlFuPqvxwdNJG6XcWfg0yQbPJhpiO4MYcy1GCSy7lqWJXYofXiOKC9xSSUPBvTukAxUmo/5PdoYNDa0JgpdCwKG2hs83dRX7cqet2BRJBJJlAZL7Tw6QYyWHSD+FzzTYWr9gO3Q=="}}
+  ],
   "timeZone": "Asia/Manila",
   "vpnPackage": "com.expressvpn.vpn",
   "apps": {
