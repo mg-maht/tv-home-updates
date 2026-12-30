@@ -1,7 +1,7 @@
 {
-  "revision": 1,
+  "revision": 2,
   "layout": "list",
-  "background": "winter-mountain-stars",
+  "background": "golf-coast",
   "main": ["sling", "youtube", "netflix", "peacock", "hulu", "appletv", "hotstar", "espn"],
   "second": ["spotify", "prime", "tennistv", "f1", "sonyliv"],
   "vpnPackage": "com.expressvpn.vpn",
