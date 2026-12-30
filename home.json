@@ -1,5 +1,5 @@
 {
-  "revision": 9,
+  "revision": 10,
   "update": {"name": "2.1", "versionCode": 10, "url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/tv-home-v2.1.0.apk", "sha256": "bed35db24e86548c5ca65888d4c5980d53acc44846642ca7f601b858f8dd3eb7"},
   "layout": "list",
   "background": "golf-coast",
@@ -19,14 +19,14 @@
     "netflix":    { "name": "Netflix",          "packages": ["com.netflix.ninja"], "vpn": true, "country": "US" },
     "hulu":       { "name": "Hulu",             "packages": ["com.hulu.plus", "com.hulu.livingroomplus"], "vpn": true, "country": "US" },
     "peacock":    { "name": "Peacock",          "packages": ["com.peacock.peacockfiretv", "com.peacocktv.peacockandroid"], "match": ["Peacock TV"], "vpn": true, "country": "US" },
-    "hotstar":    { "name": "Hotstar",          "packages": ["in.startv.hotstar", "in.startv.hotstaronly"], "match": ["JioHotstar", "Disney+ Hotstar"], "vpn": true, "country": "IN" },
+    "hotstar":    { "name": "Hotstar",          "packages": ["in.startv.hotstar", "in.startv.hotstaronly"], "match": ["JioHotstar", "Disney+ Hotstar"], "vpn": true, "country": "SG" },
     "sling":      { "name": "Sling",            "packages": ["com.sling"], "match": ["Sling TV"], "vpn": true, "country": "US" },
     "espn":       { "name": "ESPN",             "packages": ["com.espn.gtv", "com.espn.score_center"], "vpn": true, "country": "US" },
     "youtube":    { "name": "YouTube",          "packages": ["com.amazon.firetv.youtube", "com.google.android.youtube.tv"], "vpn": true, "country": "US" },
     "spotify":    { "name": "Spotify",          "packages": ["com.spotify.tv.android"], "vpn": true, "country": "US" },
     "appletv":    { "name": "Apple TV",         "packages": ["com.apple.atve.amazon.appletv", "com.apple.atve.androidtv.appletv"], "match": ["Apple TV+"], "vpn": true, "country": "US" },
     "prime":      { "name": "Prime Video",      "packages": ["com.amazon.firebat", "com.amazon.avod", "com.amazon.amazonvideo.livingroom"], "match": ["Amazon Prime Video"], "vpn": true, "country": "US" },
-    "sonyliv":    { "name": "SonyLIV",          "packages": ["com.sonyliv"], "match": ["Sony LIV"], "vpn": true, "country": "US" },
+    "sonyliv":    { "name": "SonyLIV",          "packages": ["com.sonyliv"], "match": ["Sony LIV"], "vpn": true, "country": "SG" },
     "tennistv":   { "name": "Tennis TV",        "packages": ["com.tennistv.cdtv"], "match": ["TennisTV"], "vpn": true, "country": "US" },
     "f1":         { "name": "F1",               "packages": ["com.formulaone.production"], "match": ["F1 TV", "Formula 1"], "vpn": true, "country": "US" }
   }
