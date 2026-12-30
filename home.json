@@ -1,6 +1,6 @@
 {
-  "revision": 8,
-  "update": {"name": "2.0", "versionCode": 9, "url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/tv-home-v2.0.0.apk", "sha256": "817e92a755a2fd9a485decfc570e48831ae117f56c853fab2cee8f3ff89d1718"},
+  "revision": 9,
+  "update": {"name": "2.1", "versionCode": 10, "url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/tv-home-v2.1.0.apk", "sha256": "bed35db24e86548c5ca65888d4c5980d53acc44846642ca7f601b858f8dd3eb7"},
   "layout": "list",
   "background": "golf-coast",
   "main": ["sling", "youtube", "netflix", "peacock", "hulu", "appletv", "hotstar", "espn"],
