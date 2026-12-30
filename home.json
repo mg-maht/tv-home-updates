@@ -1,5 +1,6 @@
 {
-  "revision": 2,
+  "revision": 3,
+  "update": {"versionCode": 5, "url": "https://raw.githubusercontent.com/mg-maht/tv-home-updates/HEAD/tv-home-v1.1.4.apk", "sha256": "9538a493f438a7f4f2595c237803cce782ff568ba0242de54f8f843c0868de0c"},
   "layout": "list",
   "background": "golf-coast",
   "main": ["sling", "youtube", "netflix", "peacock", "hulu", "appletv", "hotstar", "espn"],
