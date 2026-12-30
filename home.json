@@ -1,0 +1,23 @@
+{
+  "revision": 1,
+  "layout": "list",
+  "background": "winter-mountain-stars",
+  "main": ["sling", "youtube", "netflix", "peacock", "hulu", "appletv", "hotstar", "espn"],
+  "second": ["spotify", "prime", "tennistv", "f1", "sonyliv"],
+  "vpnPackage": "com.expressvpn.vpn",
+  "apps": {
+    "netflix":    { "name": "Netflix",          "packages": ["com.netflix.ninja"] },
+    "hulu":       { "name": "Hulu",             "packages": ["com.hulu.plus", "com.hulu.livingroomplus"], "vpn": true },
+    "peacock":    { "name": "Peacock",          "packages": ["com.peacock.peacockfiretv", "com.peacocktv.peacockandroid"], "match": ["Peacock TV"], "vpn": true },
+    "hotstar":    { "name": "Hotstar",          "packages": ["in.startv.hotstar", "in.startv.hotstaronly"], "match": ["JioHotstar", "Disney+ Hotstar"] },
+    "sling":      { "name": "Sling",            "packages": ["com.sling"], "match": ["Sling TV"], "vpn": true },
+    "espn":       { "name": "ESPN",             "packages": ["com.espn.gtv", "com.espn.score_center"], "vpn": true },
+    "youtube":    { "name": "YouTube",          "packages": ["com.amazon.firetv.youtube", "com.google.android.youtube.tv"] },
+    "spotify":    { "name": "Spotify",          "packages": ["com.spotify.tv.android"] },
+    "appletv":    { "name": "Apple TV",         "packages": ["com.apple.atve.amazon.appletv", "com.apple.atve.androidtv.appletv"], "match": ["Apple TV+"] },
+    "prime":      { "name": "Prime Video",      "packages": ["com.amazon.firebat", "com.amazon.avod", "com.amazon.amazonvideo.livingroom"], "match": ["Amazon Prime Video"] },
+    "sonyliv":    { "name": "SonyLIV",          "packages": ["com.sonyliv"], "match": ["Sony LIV"] },
+    "tennistv":   { "name": "Tennis TV",        "packages": ["com.tennistv.cdtv"], "match": ["TennisTV"] },
+    "f1":         { "name": "F1",               "packages": ["com.formulaone.production"], "match": ["F1 TV", "Formula 1"] }
+  }
+}
